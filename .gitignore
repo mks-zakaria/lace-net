@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.claude/
+# Per-window and per-clip cue features are derived from the face recordings: not published.
+*.npz
+# LaTeX build files
+paper/ieee_access/main.aux
+paper/ieee_access/main.log
+paper/ieee_access/main.blg
+paper/ieee_access/main.fls
+paper/ieee_access/main.out
+paper/ieee_access/main.fdb_latexmk

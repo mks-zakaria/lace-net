@@ -1,0 +1,119 @@
+{
+  "status": "done",
+  "steps": {
+    "corpus": {
+      "ts": "2026-11-07 16:10:49",
+      "n_windows": 2959,
+      "n_subjects": 40,
+      "class_dist": [
+        1447,
+        1502,
+        10
+      ],
+      "complete_windows": 1566,
+      "avail_pct": {
+        "face": 1.0,
+        "facemesh": 0.996,
+        "head_pose": 0.998,
+        "physio": 0.529
+      }
+    }
+  },
+  "summary": {
+    "grid": "gtao_grid_v1 full 3-loss factorial",
+    "n_fits": 60,
+    "rows": [
+      {
+        "config": "unimodal_facemesh_all",
+        "fusion": "unimodal",
+        "skip": null,
+        "mdrop": null,
+        "loss": "coral",
+        "unimodal": "facemesh",
+        "shuffle": null,
+        "qwk_mean": 0.3038,
+        "qwk_std": 0.0068,
+        "qwk_per_seed": [
+          0.3055,
+          0.3112,
+          0.2948
+        ],
+        "acc_mean": 0.6535,
+        "mae_mean": 0.3483,
+        "n_median": 2946,
+        "probe_seed0": null,
+        "gate_alpha_final": []
+      },
+      {
+        "config": "unimodal_facemesh_cw_soft",
+        "fusion": "unimodal",
+        "skip": null,
+        "mdrop": null,
+        "loss": "soft",
+        "unimodal": "facemesh",
+        "shuffle": null,
+        "qwk_mean": 0.2558,
+        "qwk_std": 0.0679,
+        "qwk_per_seed": [
+          0.351,
+          0.2191,
+          0.1972
+        ],
+        "acc_mean": 0.6386,
+        "mae_mean": 0.364,
+        "n_median": 1566,
+        "probe_seed0": null,
+        "gate_alpha_final": []
+      },
+      {
+        "config": "unimodal_facemesh_all_soft",
+        "fusion": "unimodal",
+        "skip": null,
+        "mdrop": null,
+        "loss": "soft",
+        "unimodal": "facemesh",
+        "shuffle": null,
+        "qwk_mean": 0.1552,
+        "qwk_std": 0.0253,
+        "qwk_per_seed": [
+          0.1429,
+          0.1904,
+          0.1322
+        ],
+        "acc_mean": 0.5778,
+        "mae_mean": 0.4235,
+        "n_median": 2946,
+        "probe_seed0": null,
+        "gate_alpha_final": []
+      },
+      {
+        "config": "unimodal_facemesh_cw",
+        "fusion": "unimodal",
+        "skip": null,
+        "mdrop": null,
+        "loss": "coral",
+        "unimodal": "facemesh",
+        "shuffle": null,
+        "qwk_mean": 0.0922,
+        "qwk_std": 0.0722,
+        "qwk_per_seed": [
+          0.0713,
+          0.0161,
+          0.1892
+        ],
+        "acc_mean": 0.5396,
+        "mae_mean": 0.4619,
+        "n_median": 1566,
+        "probe_seed0": null,
+        "gate_alpha_final": []
+      }
+    ],
+    "anchors": {
+      "face_ch4": 0.517,
+      "loro_ceiling": 0.23,
+      "majority_qwk": 0.0
+    }
+  },
+  "finished_utc": "2026-11-07 16:14:30",
+  "wall_s": 226.0
+}

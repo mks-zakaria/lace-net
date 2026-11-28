@@ -1,0 +1,362 @@
+{
+  "reproduction": [
+    {
+      "a": "rerun unimodal_facemesh_cw_soft",
+      "b": "published unimodal_facemesh_cw_soft",
+      "per_seed": [
+        {
+          "seed": 0,
+          "n": 1566,
+          "qwk_a": 0.351,
+          "qwk_b": 0.351
+        },
+        {
+          "seed": 1,
+          "n": 1566,
+          "qwk_a": 0.2191,
+          "qwk_b": 0.2191
+        },
+        {
+          "seed": 2,
+          "n": 1566,
+          "qwk_a": 0.1972,
+          "qwk_b": 0.1972
+        }
+      ],
+      "qwk_a_mean": 0.2558,
+      "qwk_a_std": 0.0679,
+      "qwk_b_mean": 0.2558,
+      "qwk_b_std": 0.0679,
+      "folds_a_better": 0,
+      "n_folds": 15,
+      "median_fold_difference": 0.0,
+      "wilcoxon_p": null
+    }
+  ],
+  "gtao_data": [
+    {
+      "a": "gTAO facemesh_all",
+      "b": "gTAO facemesh_cw",
+      "per_seed": [
+        {
+          "seed": 0,
+          "n": 1566,
+          "qwk_a": 0.3046,
+          "qwk_b": 0.0713
+        },
+        {
+          "seed": 1,
+          "n": 1566,
+          "qwk_a": 0.3376,
+          "qwk_b": 0.0161
+        },
+        {
+          "seed": 2,
+          "n": 1566,
+          "qwk_a": 0.2886,
+          "qwk_b": 0.1892
+        }
+      ],
+      "qwk_a_mean": 0.3103,
+      "qwk_a_std": 0.0204,
+      "qwk_b_mean": 0.0922,
+      "qwk_b_std": 0.0722,
+      "folds_a_better": 10,
+      "n_folds": 15,
+      "median_fold_difference": 0.1082,
+      "wilcoxon_p": 0.03533935546875
+    },
+    {
+      "a": "gTAO facemesh_all_soft",
+      "b": "gTAO facemesh_cw_soft",
+      "per_seed": [
+        {
+          "seed": 0,
+          "n": 1566,
+          "qwk_a": 0.3094,
+          "qwk_b": 0.351
+        },
+        {
+          "seed": 1,
+          "n": 1566,
+          "qwk_a": 0.255,
+          "qwk_b": 0.2191
+        },
+        {
+          "seed": 2,
+          "n": 1566,
+          "qwk_a": 0.2152,
+          "qwk_b": 0.1972
+        }
+      ],
+      "qwk_a_mean": 0.2599,
+      "qwk_a_std": 0.0386,
+      "qwk_b_mean": 0.2558,
+      "qwk_b_std": 0.0679,
+      "folds_a_better": 6,
+      "n_folds": 15,
+      "median_fold_difference": -0.0322,
+      "wilcoxon_p": 0.803955078125
+    }
+  ],
+  "equal_data_complete": [
+    {
+      "a": "LACE all_raw_mlp_acc1_coral",
+      "b": "gTAO unimodal_facemesh_all",
+      "per_seed": [
+        {
+          "seed": 0,
+          "n": 1566,
+          "qwk_a": 0.4505,
+          "qwk_b": 0.3046
+        },
+        {
+          "seed": 1,
+          "n": 1566,
+          "qwk_a": 0.4621,
+          "qwk_b": 0.3376
+        },
+        {
+          "seed": 2,
+          "n": 1566,
+          "qwk_a": 0.3485,
+          "qwk_b": 0.2886
+        }
+      ],
+      "qwk_a_mean": 0.4204,
+      "qwk_a_std": 0.051,
+      "qwk_b_mean": 0.3103,
+      "qwk_b_std": 0.0204,
+      "folds_a_better": 9,
+      "n_folds": 15,
+      "median_fold_difference": 0.1403,
+      "wilcoxon_p": 0.207763671875
+    },
+    {
+      "a": "LACE all_raw_mlp_acc1_coral",
+      "b": "gTAO unimodal_facemesh_all_soft",
+      "per_seed": [
+        {
+          "seed": 0,
+          "n": 1566,
+          "qwk_a": 0.4505,
+          "qwk_b": 0.3094
+        },
+        {
+          "seed": 1,
+          "n": 1566,
+          "qwk_a": 0.4621,
+          "qwk_b": 0.255
+        },
+        {
+          "seed": 2,
+          "n": 1566,
+          "qwk_a": 0.3485,
+          "qwk_b": 0.2152
+        }
+      ],
+      "qwk_a_mean": 0.4204,
+      "qwk_a_std": 0.051,
+      "qwk_b_mean": 0.2599,
+      "qwk_b_std": 0.0386,
+      "folds_a_better": 10,
+      "n_folds": 15,
+      "median_fold_difference": 0.266,
+      "wilcoxon_p": 0.083251953125
+    },
+    {
+      "a": "LACE all_raw_linear_acc1_coral",
+      "b": "gTAO unimodal_facemesh_all",
+      "per_seed": [
+        {
+          "seed": 0,
+          "n": 1566,
+          "qwk_a": 0.2925,
+          "qwk_b": 0.3046
+        },
+        {
+          "seed": 1,
+          "n": 1566,
+          "qwk_a": 0.373,
+          "qwk_b": 0.3376
+        },
+        {
+          "seed": 2,
+          "n": 1566,
+          "qwk_a": 0.2488,
+          "qwk_b": 0.2886
+        }
+      ],
+      "qwk_a_mean": 0.3048,
+      "qwk_a_std": 0.0514,
+      "qwk_b_mean": 0.3103,
+      "qwk_b_std": 0.0204,
+      "folds_a_better": 8,
+      "n_folds": 15,
+      "median_fold_difference": 0.0416,
+      "wilcoxon_p": 0.389404296875
+    },
+    {
+      "a": "LACE all_raw_linear_acc1_coral",
+      "b": "gTAO unimodal_facemesh_all_soft",
+      "per_seed": [
+        {
+          "seed": 0,
+          "n": 1566,
+          "qwk_a": 0.2925,
+          "qwk_b": 0.3094
+        },
+        {
+          "seed": 1,
+          "n": 1566,
+          "qwk_a": 0.373,
+          "qwk_b": 0.255
+        },
+        {
+          "seed": 2,
+          "n": 1566,
+          "qwk_a": 0.2488,
+          "qwk_b": 0.2152
+        }
+      ],
+      "qwk_a_mean": 0.3048,
+      "qwk_a_std": 0.0514,
+      "qwk_b_mean": 0.2599,
+      "qwk_b_std": 0.0386,
+      "folds_a_better": 10,
+      "n_folds": 15,
+      "median_fold_difference": 0.1637,
+      "wilcoxon_p": 0.207763671875
+    }
+  ],
+  "equal_data_all": [
+    {
+      "a": "LACE all_raw_mlp_acc1_coral",
+      "b": "gTAO unimodal_facemesh_all",
+      "per_seed": [
+        {
+          "seed": 0,
+          "n": 2944,
+          "qwk_a": 0.3904,
+          "qwk_b": 0.3049
+        },
+        {
+          "seed": 1,
+          "n": 2944,
+          "qwk_a": 0.4285,
+          "qwk_b": 0.3106
+        },
+        {
+          "seed": 2,
+          "n": 2944,
+          "qwk_a": 0.3381,
+          "qwk_b": 0.295
+        }
+      ],
+      "qwk_a_mean": 0.3857,
+      "qwk_a_std": 0.0371,
+      "qwk_b_mean": 0.3035,
+      "qwk_b_std": 0.0064,
+      "folds_a_better": 10,
+      "n_folds": 15,
+      "median_fold_difference": 0.0242,
+      "wilcoxon_p": 0.10699462890625
+    },
+    {
+      "a": "LACE all_raw_mlp_acc1_coral",
+      "b": "gTAO unimodal_facemesh_all_soft",
+      "per_seed": [
+        {
+          "seed": 0,
+          "n": 2944,
+          "qwk_a": 0.3904,
+          "qwk_b": 0.1438
+        },
+        {
+          "seed": 1,
+          "n": 2944,
+          "qwk_a": 0.4285,
+          "qwk_b": 0.1903
+        },
+        {
+          "seed": 2,
+          "n": 2944,
+          "qwk_a": 0.3381,
+          "qwk_b": 0.1316
+        }
+      ],
+      "qwk_a_mean": 0.3857,
+      "qwk_a_std": 0.0371,
+      "qwk_b_mean": 0.1552,
+      "qwk_b_std": 0.0253,
+      "folds_a_better": 11,
+      "n_folds": 15,
+      "median_fold_difference": 0.2838,
+      "wilcoxon_p": 0.00537109375
+    },
+    {
+      "a": "LACE all_raw_linear_acc1_coral",
+      "b": "gTAO unimodal_facemesh_all",
+      "per_seed": [
+        {
+          "seed": 0,
+          "n": 2944,
+          "qwk_a": 0.2978,
+          "qwk_b": 0.3049
+        },
+        {
+          "seed": 1,
+          "n": 2944,
+          "qwk_a": 0.3586,
+          "qwk_b": 0.3106
+        },
+        {
+          "seed": 2,
+          "n": 2944,
+          "qwk_a": 0.2677,
+          "qwk_b": 0.295
+        }
+      ],
+      "qwk_a_mean": 0.308,
+      "qwk_a_std": 0.0378,
+      "qwk_b_mean": 0.3035,
+      "qwk_b_std": 0.0064,
+      "folds_a_better": 8,
+      "n_folds": 15,
+      "median_fold_difference": 0.0481,
+      "wilcoxon_p": 0.5614013671875
+    },
+    {
+      "a": "LACE all_raw_linear_acc1_coral",
+      "b": "gTAO unimodal_facemesh_all_soft",
+      "per_seed": [
+        {
+          "seed": 0,
+          "n": 2944,
+          "qwk_a": 0.2978,
+          "qwk_b": 0.1438
+        },
+        {
+          "seed": 1,
+          "n": 2944,
+          "qwk_a": 0.3586,
+          "qwk_b": 0.1903
+        },
+        {
+          "seed": 2,
+          "n": 2944,
+          "qwk_a": 0.2677,
+          "qwk_b": 0.1316
+        }
+      ],
+      "qwk_a_mean": 0.308,
+      "qwk_a_std": 0.0378,
+      "qwk_b_mean": 0.1552,
+      "qwk_b_std": 0.0253,
+      "folds_a_better": 11,
+      "n_folds": 15,
+      "median_fold_difference": 0.173,
+      "wilcoxon_p": 0.01806640625
+    }
+  ]
+}

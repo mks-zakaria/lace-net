@@ -1,0 +1,18 @@
+{
+  "windows": 2959,
+  "subjects": 40,
+  "windows_with_face_mesh": 2944,
+  "availability_percent": 99.5,
+  "class_counts_available": [
+    1432,
+    1502,
+    10
+  ],
+  "frames_per_window_median": 34.0,
+  "frames_per_window_min": 6,
+  "mesh_frames_per_window_median": 32.0,
+  "baseline_mode": "running",
+  "n_cues": 14,
+  "features_per_window": 46,
+  "seconds": 1010.5
+}
